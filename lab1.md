@@ -24,6 +24,13 @@
 
 ## **JAVASCRIPT** 
 * FOR SIGNIN AND SIGNUP PAGES JAVASCRIPT IS USED 
+![]( https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/photos%20lab1/regc.JPG)
+
+
+![]( https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/photos%20lab1/logc.JPG)
+
+
+
 
 
 
@@ -34,13 +41,15 @@
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/photos%20lab1/login.JPG)
 
-* SIGNIN USIGN FACEBOOK
+## **SIGNIN USIGN FACEBOOK**
+
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/photos%20lab1/facebook.JPG)
 
 
 
-* SIGNIN USING GOOGLE
+## **SIGNIN USING GOOGLE**
+
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/photos%20lab1/google.JPG)
 
@@ -91,6 +100,7 @@ CHECK THE PROXIMITY OF CODE IN JSLINT
 * CREATE A UML DIAGRAM FOR SCHOOL LIBRARY
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/photos%20lab1/LIBRARY.jpg)
+
 
 
 ## **CONTRIBUTION**
