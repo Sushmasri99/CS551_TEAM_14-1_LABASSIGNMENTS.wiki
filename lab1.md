@@ -30,9 +30,14 @@
 
 * SIGNIN USIGN FACEBOOK
 
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/photos%20lab1/facebook.JPG)
+
 
 
 * SIGNIN USING GOOGLE
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/photos%20lab1/google.JPG)
+
+
 
 
 
@@ -46,6 +51,11 @@
 * WE HAVE CREATED A TRANSLATOR APPLICATION AND THE RELATED YOUTUBE VIDEOS WILL SHOWUP ACCORDING TO THE SEARCH TEXT.
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/photos%20lab1/m1.JPG)
+
+## **JSLINT**
+CHECK THE CODE QUALITY IN JSLINT
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/photos%20lab1/jslint.JPG)
 
 
 
