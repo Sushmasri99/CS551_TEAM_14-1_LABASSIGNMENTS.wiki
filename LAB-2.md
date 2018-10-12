@@ -87,13 +87,28 @@ FOR THE SECOND PART OF THE ASSIGNMENT WE HAVE USED THE IONIC DEVAPP TO DEPLOY TH
 
 * HTML CODE SNIPPET FOR LOGIN USER INTERFACE
 
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/loginhtml.png)
+
+
 * THIS IS THE FOLLOWING CODE FOR REGISTRATIONN PAGE
+
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/registratrion.png)
 
 
 * CSS CODE IS USED FOR MAKING GOOD USER INTERFACE.
 
 
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/css.png)
+
+
 * CREATED 2 TEXT BOXES AND 2 BUTTONS IN THE FOLLOWING CODE
+
+
+https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/textbox%26button.png
+
+
   
 * AS THERE ARE 2 PAGES LOGIN AND REGISTRATION PAGE, LOGIN PAGE IS CONSIDERED AS THE ROOT PAGE
 
