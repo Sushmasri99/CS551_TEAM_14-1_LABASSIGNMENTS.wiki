@@ -173,4 +173,7 @@ WE HAVE USED KARMA AND JASMINE TO RUN THE UNIT TEST CASES.
 TESTING SNIPPET
 
 
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/test.PNG)
+
+
 
