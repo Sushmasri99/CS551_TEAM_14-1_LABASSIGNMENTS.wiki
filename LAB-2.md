@@ -120,31 +120,49 @@ https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%20
 
 * LOGIN PAGE
 
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/IMG-1305.JPG)
 
 
 * REGISTRATION PAGE
 
 
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/IMG-1306.JPG)
+
+
+
 * IF THE CREDENTIALS ENTERED WRONG THEN A MESSAGE WILL POPUP SAYING LOGIN UNSUCCESSFUL 
+
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/IMG-1307.JPG)
 
 
 
 * MAIN PAGE CONTAINING THE LOGOUT BUTTON AND TAKE A PICTURE
 
 
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/IMG-1308.JPG)
 
 
-  
+
 * ON CLICK TAKE A PICTURE IT WILL REDIRECT TO THE FACE RECOGNITION SCREEN
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/IMG-1311.JPG)
 
 
 
 * AFTER CLICKING THE PICTURE, THE RESPECTIVE PERSON AGE AND GENDER WILL BE DISPLAYED
 
 
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/IMG-1312.JPG)
+
+
+
+
 
  * IF A TEXT IS GIVING, IT IS CONVERTED TO SPEECH. 
  * WE HAVE USED THE GOGGLE TRANSLATE API.
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/IMG-1313.JPG)
 
 
 
