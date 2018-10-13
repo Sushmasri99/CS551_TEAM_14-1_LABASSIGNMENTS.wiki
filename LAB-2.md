@@ -19,8 +19,10 @@
 
 ### **CONTRIBUTION:** 
 
-SUSHMASRI SURAPANENI(50%):Login and Registration activities,Home Activity,Documentation.
-SAI KALYAN VYTLA(50%):Mashup page,Testing & plugin,Documentation.
+SUSHMASRI SURAPANENI(50%): Login and Registration activities, Home Activity, Documentation.
+
+
+SAI KALYAN VYTLA(50%): Mashup page, Testing & plugin, Documentation.
 
 
 ### **DESCRIPTION:**
