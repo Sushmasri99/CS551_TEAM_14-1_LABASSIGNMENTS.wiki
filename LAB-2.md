@@ -11,9 +11,8 @@
 ### **CLASS ID 56**
 
 
-[https://www.youtube.com/channel/UCe7gMIbUw72L2Q7Yzgvjzwg?view_as=subscriber](YOUTUBE LINK)
 
-
+[YOUTUBE LINK](https://www.youtube.com/channel/UCe7gMIbUw72L2Q7Yzgvjzwg?view_as=subscriber)
 
 
 
@@ -50,6 +49,9 @@ FOR THIS LAB ASSIGNMENT WE HAVE CREATED THE FOLLOWING ACTIVITIES
 
 
 ***
+
+
+[SOURCE CODE](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/tree/master/lab2.1)
 
 
 ### **CODE SNIPPETS**
