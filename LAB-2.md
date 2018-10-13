@@ -48,22 +48,40 @@ FOR THIS LAB ASSIGNMENT WE HAVE CREATED THE FOLLOWING ACTIVITIES
 * LOGIN AND REGISTRATION PAGES ARE CREATED BY ENABLING SIGN IN AUTHENTICATION.
 
 
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/1.png)
+
 
 * DEVELOPING LOGIN SCREEN
 
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/2.png)
+
 * DEVELOPING REGISTRATION SCREEN
+
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/3.png)
 
 * CONNECTING FIREBASE ACCOUNT TO ANDROID STUDIO.
 
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/4.png)
+
 * FIREBASE AUTHENTICATION STORAGE
 
-* USED UCLASSIFY API TO CONVERT SPEECH TO TEXT AND APPLY SENTIMENTAL ANALYSIS.
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/5.png)
+
+
+* USED CLASSIFY API TO CONVERT SPEECH TO TEXT AND APPLY SENTIMENTAL ANALYSIS.
+
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/6.png)
 
 
 
 ### **OUTPUT**
 
 * LOGIN PAGE
+
+
 
 
 
