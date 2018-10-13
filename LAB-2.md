@@ -82,18 +82,40 @@ FOR THIS LAB ASSIGNMENT WE HAVE CREATED THE FOLLOWING ACTIVITIES
 * LOGIN PAGE
 
 
-
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/Screenshot_20181012-192848.png)
 
 
 * REGISTRATION PAGE
 
 
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/Screenshot_20181012-192805.png)
+
 
 * MAIN PAGE
 
 
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/Screenshot_20181012-193031.png)
+
+
 * APPLYING SENTIMENTAL ANALYSIS TO TEXT PAGES.
 
+
+![]( https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/Screenshot_20181012-193241.png)
+
+
+
+* AFTER THE SENTENCE IS SPOKEN IT IS DISPLAYED ON THE MAIN SCREEN
+
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/Screenshot_20181012-193253.png)
+
+
+
+* POSITIVITY AND NEGATIVITY OF THE SENTENCE IS GIVEN
+
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/Screenshot_20181012-193302.png)
+ 
 
 
 
