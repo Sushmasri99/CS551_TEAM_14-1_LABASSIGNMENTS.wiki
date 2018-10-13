@@ -10,6 +10,8 @@
 
 ### **CLASS ID 56**
 
+
+
 ### **CONTRIBUTION:**
 
 ### **DESCRIPTION:**
@@ -56,16 +58,21 @@ FOR THIS LAB ASSIGNMENT WE HAVE CREATED THE FOLLOWING ACTIVITIES
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/2.png)
 
+
 * DEVELOPING REGISTRATION SCREEN
 
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/3.png)
 
+
 * CONNECTING FIREBASE ACCOUNT TO ANDROID STUDIO.
+
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/4.png)
 
+
 * FIREBASE AUTHENTICATION STORAGE
+
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/5.png)
 
@@ -97,21 +104,25 @@ FOR THIS LAB ASSIGNMENT WE HAVE CREATED THE FOLLOWING ACTIVITIES
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/Screenshot_20181012-193031.png)
 
 
+
 * APPLYING SENTIMENTAL ANALYSIS TO TEXT PAGES.
+
 
 
 ![]( https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/Screenshot_20181012-193241.png)
 
 
 
-* AFTER THE SENTENCE IS SPOKEN IT IS DISPLAYED ON THE MAIN SCREEN
+* AFTER THE SENTENCE IS SPOKEN IT IS DISPLAYED ON THE MAIN SCREEN.
+
 
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/Screenshot_20181012-193253.png)
 
 
 
-* POSITIVITY AND NEGATIVITY OF THE SENTENCE IS GIVEN
+* POSITIVE AND NEGATIVE PRCENTAGE OF THE SENTENCE IS DISPLAYED.
+
 
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/lab%202/documentation/Screenshot_20181012-193302.png)
