@@ -45,6 +45,27 @@ To run the program on the server side we have used the port number.
 
 ## **OUTPUT**
 
+* We have a index page, where user can give details about car such as license plate number and some records about the car
+
+* Now we can able to see records in the data base we created
+
+* we can search the records of the car by license plate number and it is displayed on the home page.
+
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/Lab%203/Documentation/1.JPG)
+
+
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/Lab%203/Documentation/2.JPG)
+
+
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/Lab%203/Documentation/3.JPG)
+
+
+![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/Lab%203/Documentation/4.JPG)
+
+
+
+
+
 
 
 
