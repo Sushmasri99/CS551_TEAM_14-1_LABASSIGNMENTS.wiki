@@ -22,7 +22,7 @@ HTML page is written to add license plate name and information such as stolen an
 
 **CSS :**
 
-CSS IS WRITTEN TO MAKE GOOD UI
+CSS is written to make good UI.
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/LAB%203/documentation/css.JPG)
 
@@ -41,5 +41,12 @@ MONGO DB is a free and open source cross platform document oriented database pro
 To run the program on the server side we have used the port number.
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/LAB%203/documentation/server.JPG)
+
+
+## **OUTPUT**
+
+
+
+
 
 
