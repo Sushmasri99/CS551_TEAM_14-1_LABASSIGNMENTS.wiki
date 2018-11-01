@@ -15,23 +15,31 @@
 * This application is deployed on Heroku Cloud so we are using the Java API call in order to insert, update and delete the data from HTML page.
 # Source Code 
 
-HTML : 
+**HTML :** 
 HTML page is written to add license plate name and information such as stolen and if the car is meet with the accident.
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/LAB%203/documentation/html%20page.JPG)
 
-CSS :
+**CSS :**
 
 CSS IS WRITTEN TO MAKE GOOD UI
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/LAB%203/documentation/css.JPG)
 
-JAVA SCRIPT:
+**JAVA SCRIPT:**
 
 JAVA SCRIPT is the programming language of HTML and webpages
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/LAB%203/documentation/index.JPG)
 
+**MONGO :**
+
+MONGO DB is a free and open source cross platform document oriented database program.
+
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/LAB%203/documentation/mongo.JPG)
 
+To run the program on the server side we have used the port number.
+
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/LAB%203/documentation/server.JPG)
+
+
