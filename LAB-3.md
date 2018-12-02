@@ -51,10 +51,16 @@ To run the program on the server side we have used the port number.
 
 * we can search the records of the car by license plate number and it is displayed on the home page.
 
-![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/Lab%203/Documentation/1.JPG)
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/LAB%203/documentation/1.JPG)
 
 
-![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/Lab%203/Documentation/2.JPG)
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/LAB%203/documentation/2.JPG)
+
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/LAB%203/documentation/3.JPG)
+
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_LABASSIGNMENTS/blob/master/LAB%203/documentation/4.JPG)
 
 
 ![](https://github.com/pranithakarumanchi99/CS551_TEAM-14-2_LAB-ASSIGNMENTS/blob/master/Lab%203/Documentation/3.JPG)
